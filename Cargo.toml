@@ -8,4 +8,7 @@ keywords = ["geometric-algebra", "clifford", "conformal", "rotor", "spacetime"]
 categories = ["mathematics", "science"]
 repository = "https://github.com/SuperInstance/ga-core"
 
+homepage = "https://github.com/SuperInstance/ga-core-rs"
+documentation = "https://docs.rs/ga-core"
+readme = "README.md"
 [lib]
